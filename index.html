@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amina's Digital Shop</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Amina's Digital Shop</h1>
+      <a class="basket-link" href="#basket" aria-label="Basket">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="8" cy="21" r="1"></circle>
+          <circle cx="19" cy="21" r="1"></circle>
+          <path d="M2 3h2l2.7 12.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L22 8H5.1"></path>
+        </svg>
+        <span id="basket-count">0</span>
+        <span>Basket</span>
+      </a>
+    </header>
+    <p id="status">Open in London - 32 in stock</p>
+    <section id="products">
+      <h2>All products</h2>
+      <div id="product-grid"></div>
+    </section>
+    <pre id="facts"></pre>
+    <script src="script.js" defer></script>
+    <script type="module" src="shop-module.js"></script>
+  </body>
+</html>

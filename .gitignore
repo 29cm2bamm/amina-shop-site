@@ -1,0 +1,2 @@
+# Private files: never save these in git
+.env
